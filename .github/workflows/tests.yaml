@@ -3,8 +3,9 @@ name: Run Pytest
 on:
   push:
     branches: [main]
-  pull_request:
-  merge_group:
+  ## Zet deze aan als je wilt dat de tests ook draaien bij pull requests en merge groups
+  # pull_request:
+  # merge_group:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
