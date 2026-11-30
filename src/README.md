@@ -1,4 +1,4 @@
 # Python package template
 
-Why two readme's? This is available to whomever downloads the python package.
-This can be a different audience to developers that visit your github page, this is also what is rendered on [PyPi](https://pypi.org/).
+Why two READMEs? This one is available to whoever downloads the Python package.
+That can be a different audience from the developers who visit your GitHub page. This is also what is rendered on [PyPI](https://pypi.org/).
